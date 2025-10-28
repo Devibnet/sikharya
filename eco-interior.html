@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Interior Bali - Interior & Furniture Store</title>
+    <meta name="description" content="Eco Interior Bali - Toko furniture dan interior design dengan koleksi eksklusif. Menyediakan furnitur berkualitas tinggi untuk hunian mewah.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/eco-interior.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>ECO INTERIOR BALI</h2>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="sikharya.html" class="nav-link">Sikharya</a>
+                <a href="#products" class="nav-link">Products</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-eco">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text fade-in">
+                <h1 class="hero-title">Eco Interior Bali</h1>
+                <p class="hero-subtitle">Interior & Furniture Store</p>
+                <p class="hero-description">
+                    Koleksi furniture dan interior design eksklusif untuk hunian mewah Anda. 
+                    Menyediakan furnitur berkualitas tinggi dengan desain modern dan elegan.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section class="search-filter">
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Cari produk furniture..." class="search-input">
+                <button class="search-btn" id="search-btn">🔍</button>
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-tab active" data-category="all">Semua</button>
+                <button class="filter-tab" data-category="living">Living Room</button>
+                <button class="filter-tab" data-category="bedroom">Bedroom</button>
+                <button class="filter-tab" data-category="dining">Dining</button>
+                <button class="filter-tab" data-category="office">Office</button>
+                <button class="filter-tab" data-category="outdoor">Outdoor</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Koleksi Furniture</h2>
+                <p class="section-subtitle">Furnitur Berkualitas Tinggi untuk Hunian Mewah</p>
+            </div>
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Kategori Produk</h2>
+                <p class="section-subtitle">Temukan Furnitur Sesuai Kebutuhan Anda</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">🛋️</div>
+                    <h3>Living Room</h3>
+                    <p>Sofa, meja kopi, TV stand, dan aksesoris ruang tamu</p>
+                    <span class="product-count">25 Produk</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🛏️</div>
+                    <h3>Bedroom</h3>
+                    <p>Tempat tidur, lemari, meja rias, dan furnitur kamar tidur</p>
+                    <span class="product-count">18 Produk</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🍽️</div>
+                    <h3>Dining</h3>
+                    <p>Meja makan, kursi, buffet, dan furnitur ruang makan</p>
+                    <span class="product-count">12 Produk</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">💼</div>
+                    <h3>Office</h3>
+                    <p>Meja kerja, kursi kantor, lemari arsip, dan furnitur kantor</p>
+                    <span class="product-count">15 Produk</span>
+                </div>
+                <div class="category-card">
+                    <div class="category-icon">🌿</div>
+                    <h3>Outdoor</h3>
+                    <p>Furnitur taman, gazebo, dan furnitur outdoor</p>
+                    <span class="product-count">8 Produk</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-eco">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang Eco Interior Bali</h2>
+                <p class="section-subtitle">Kualitas & Desain Terbaik</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Keunggulan Eco Interior Bali</h3>
+                    <p>
+                        Eco Interior Bali adalah divisi furniture dan interior design dari PT. SIKHARYA TAMA PERSADA 
+                        yang mengkhususkan diri dalam menyediakan furnitur berkualitas tinggi dengan desain modern 
+                        dan elegan. Kami berkomitmen menghadirkan produk terbaik untuk hunian mewah Anda.
+                    </p>
+                    <div class="features">
+                        <div class="feature">
+                            <div class="feature-icon">✨</div>
+                            <h4>Premium Quality</h4>
+                            <p>Material berkualitas tinggi dan tahan lama</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🎨</div>
+                            <h4>Modern Design</h4>
+                            <p>Desain modern dan elegan sesuai tren terkini</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <p>Interior & Furniture</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hubungi Eco Interior Bali</h2>
+                <p class="section-subtitle">Konsultasikan Kebutuhan Furniture Anda</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>ecointerior@sikharyatama.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <p>+62 812-3456-7890</p>
+                            <a href="https://wa.me/6281234567890" class="btn btn-whatsapp">Chat WhatsApp</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-details">
+                            <h4>Showroom</h4>
+                            <p>Denpasar, Bali, Indonesia</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Kirim Pesan</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Nomor Telepon">
+                        </div>
+                        <div class="form-group">
+                            <select id="interest" name="interest" required>
+                                <option value="">Pilih Kategori Minat</option>
+                                <option value="living">Living Room</option>
+                                <option value="bedroom">Bedroom</option>
+                                <option value="dining">Dining</option>
+                                <option value="office">Office</option>
+                                <option value="outdoor">Outdoor</option>
+                                <option value="custom">Custom Design</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Deskripsi kebutuhan furniture" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Eco Interior Bali</h3>
+                    <p>Interior & Furniture Store</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#products">Living Room</a></li>
+                        <li><a href="#products">Bedroom</a></li>
+                        <li><a href="#products">Dining</a></li>
+                        <li><a href="#products">Office</a></li>
+                        <li><a href="#products">Outdoor</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📧 ecointerior@sikharyatama.com</p>
+                    <p>📱 +62 812-3456-7890</p>
+                    <p>📍 Denpasar, Bali</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Eco Interior Bali - PT. SIKHARYA TAMA PERSADA. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Pre-Order Modal -->
+    <div id="preorder-modal" class="preorder-modal">
+        <div class="modal-overlay">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Form Pre-Order Eco Interior</h3>
+                    <button class="modal-close" id="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <form id="preorder-form" class="preorder-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-email">Email *</label>
+                                <input type="email" id="customer-email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="customer-name">Nama Customer *</label>
+                                <input type="text" id="customer-name" name="name" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="customer-address">Alamat Lengkap *</label>
+                            <textarea id="customer-address" name="address" rows="3" required></textarea>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="customer-phone">Nomor Telepon *</label>
+                                <input type="tel" id="customer-phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="product-quantity">Jumlah Pemesanan *</label>
+                                <input type="number" id="product-quantity" name="quantity" min="1" value="1" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="product-type">Jenis Eco-Interior</label>
+                                <input type="text" id="product-type" name="product_type" readonly>
+                            </div>
+                            <div class="form-group">
+                                <label for="product-price">Harga Satuan (Rp)</label>
+                                <input type="text" id="product-price" name="price" readonly>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="total-price">Total Harga (Rp)</label>
+                            <input type="text" id="total-price" name="total" readonly>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary" id="cancel-order">Batal</button>
+                            <button type="submit" class="btn btn-primary" id="submit-order">
+                                Kirim via WhatsApp
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/eco-interior.js"></script>
+</body>
+</html>
